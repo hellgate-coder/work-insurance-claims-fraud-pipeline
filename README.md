@@ -31,3 +31,16 @@ pytest -q tests
 - Flagged claims are candidates for review, not proof of fraud.
 - The method flags amount outliers only. It does not use provider history, duplicate-claim matching, or network analysis.
 - The synthetic data has a few planted high-amount claims, so the flag count shows the method working, not real fraud rates.
+
+## Live app
+
+Runs as a Streamlit app. To host it on Streamlit Community Cloud: sign in at share.streamlit.io with GitHub, choose **New app**, select this repository, branch `main`, and main file `app.py`.
+
+Live link: [add after deployment]
+
+## Run the app locally
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
